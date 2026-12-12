@@ -1,0 +1,70 @@
+Tidepath Coastal Trail Series. The hero adapts the Module 8 Photoshop plate.
+
+PHOTO CREDITS
+Files in License Plate Photos are the unedited web renditions used as
+sources. The collage adapts them through selection, cropping, masking,
+resizing, rotation, and tonal adjustment.
+
+01 / T / Oregon 1964–72, GGT 297
+IAMSatisfied • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Oregon_1964-72_license_plate_with_1976_sticker_-_Number_GGT_297.jpg
+
+02 / I / Idaho sample plate
+Idaho Transportation Department • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Idaho_Sample_Plate.jpg
+
+03 / D / New York 1955, D80-91
+Jerry “Woody” • CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:NEW_YORK_1955_LICENSE_PLATE_-_Flickr_-_woody1778a.jpg
+
+04 / E / Alberta 1959 exempt plate, E52-612
+Jerry “Woody” (Woody1778) • CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Alberta_1959_Exempt_license_plate_-_Number_E52-612.jpg
+
+05 / P / Georgia 1976 plate with 1977 sticker, GPO 643
+Jaycarlcooper • CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Georgia_1977_license_plate_sticker_on_1976_license_plate_-_Number_GPO_643.jpg
+
+06 / A / New Jersey 1958 farm truck plate
+Jerry “Woody” • CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:NEW_JERSEY_1958_-FARM_TRUCK_LICENSE_PLATE_-_Flickr_-_woody1778a.jpg
+
+07 / T / Arizona 1973 truck-tractor plate, 2TB-327
+Dickelbers • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:1973_Arizona_license_plate_2TB-327_Truck-Tractor.jpg
+
+08 / H / Arizona 1953, H-8474
+Absecon 49, with a hue revision by Illegitimate Barrister • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:1953_Arizona_license_plate.jpg
+
+License terms
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+The adapted photographic cutouts are provided under CC BY-SA 4.0.
+The existing Tidepath crest is included from the Week 3 brand assets.
+
+
+Tidepath logo, app icon, repeat pattern, and polo artwork: Siddhant Tuli, AVT 110 Illustrator and Photoshop projects.
+
+Coffee photographs and film: adapted from the submitted InDesign brochure.
+ - Unsplash License
+1. Claire (ngnng), "A cozy coffee shop interior with plants"
+   https://unsplash.com/photos/1gJ7LRRJyxQ
+2. Mona Jain, "Close-up of coffee grounds in a pour-over filter"
+   https://unsplash.com/photos/sZdQWUOatKw
+3. Blake Wisz, "Hand holding roasted coffee beans over a bag"
+   https://unsplash.com/photos/u_lw0smmB_s
+4. Kris Tian, "Barista preparing coffee behind a counter"
+   https://unsplash.com/photos/KJ0ephg0PwU
+
+
+Harbor hoodie concept image: created for the Tidepath final project using OpenAI ImageGen.
+Prompt: Landscape studio catalog flat lay of a single deep coastal teal pullover hoodie for the Tidepath Coastal Trail Series. Small cream embroidered text “Tidepath” with a tiny coral waypoint dot on the wearer's left chest. Thick cotton fleece, ribbed cuffs, kangaroo pocket, natural folds. Entire garment visible on a warm cream seamless background with a soft daylight shadow. No props, no person, no surrounding text.
+
+Brewing demonstrations by James Hoffmann, embedded from YouTube.
+A Better 1 Cup V60 Technique — https://www.youtube.com/watch?v=1oB1oDrDkHM
+The Ultimate V60 Technique — https://www.youtube.com/watch?v=AI4ynXzkSQo
+Slideshow interaction reference: W3C WAI, Controls and Interaction
+https://www.w3.org/WAI/tutorials/carousels/controls/

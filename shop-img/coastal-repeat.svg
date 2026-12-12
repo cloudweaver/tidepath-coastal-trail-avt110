@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192pt" height="132pt" viewBox="0 0 192 132">
+<defs><pattern id="TidepathCoastalRepeat" width="32" height="32" patternUnits="userSpaceOnUse">
+<rect width="32" height="32" fill="#e3ebe2"/>
+<path d="M-8 15 Q0 3 8 15 T24 15 T40 15" fill="none" stroke="#147f78" stroke-width="3"/>
+<path d="M-8 28 Q0 16 8 28 T24 28 T40 28" fill="none" stroke="#12383e" stroke-width="3"/>
+<circle cx="16" cy="4" r="2.5" fill="#e16d50"/>
+</pattern></defs><rect width="192" height="132" fill="url(#TidepathCoastalRepeat)"/>
+</svg>
